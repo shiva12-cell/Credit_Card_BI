@@ -6,15 +6,13 @@ This repository contains two interactive Power BI dashboards built to track Cred
 
 ```
 .
+├── dashboard/
+│   └── CreditCard.pbix                              # Power BI report with both dashboards
 ├── data/
 │   ├── CreditCard.csv                               # 10,293 transaction rows
 │   └── customer.csv                                 # 10,293 customer rows
-├── dashboard/
-│   └── CreditCard.pbix                              # Power BI report with both dashboards
 ├── reports/
 │   └── Credit_Card_Weekly_Report.pptx               # 5-slide summary presentation
-├── docs/
-│   └── Credit_Card_Weekly_Report_Overview.pdf       # Project brief and requirements
 └── README.md
 ```
 
