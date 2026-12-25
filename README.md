@@ -13,7 +13,7 @@ This repository contains two interactive Power BI dashboards built to track Cred
 │   ├── CreditCard.csv                               # 10,293 transaction rows
 │   └── customer.csv                                 # 10,293 customer rows
 ├── reports/
-│   └── Credit_Card_Weekly_Report.pdf          # Summary report PDF
+│   └── Credit_Card_Weekly_Report.pdf                # Summary report PDF
 └── README.md
 ```
 
@@ -23,7 +23,7 @@ This repository contains two interactive Power BI dashboards built to track Cred
    Tracks key customer metrics with interactive filters for Age Group, Gender, and Income Group (Low, Med, High).
 
 2. **Credit Card Transaction Report**
-   Analyzes credit card spending patterns, transaction frequency, and weekly revenue performance with filters for Age Group, Spending Category (`Exp Type`), and Week (`Week_Num`).
+   Analyses credit card spending patterns, transaction frequency, and weekly revenue performance with filters for Age Group, Spending Category (`Exp Type`), and Week (`Week_Num`).
 
 ## Data and DAX Approach
 
