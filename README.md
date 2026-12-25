@@ -13,7 +13,7 @@ This repository contains two interactive Power BI dashboards built to track Cred
 │   ├── CreditCard.csv                               # 10,293 transaction rows
 │   └── customer.csv                                 # 10,293 customer rows
 ├── reports/
-│   └── Credit_Card_Weekly_Report_Final.pdf          # Summary report PDF
+│   └── Credit_Card_Weekly_Report.pdf          # Summary report PDF
 └── README.md
 ```
 
